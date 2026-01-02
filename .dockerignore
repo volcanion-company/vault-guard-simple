@@ -1,0 +1,34 @@
+# Directories
+**/bin/
+**/obj/
+**/out/
+**/logs/
+**/.vs/
+**/.vscode/
+**/.idea/
+
+# Files
+**/*.user
+**/*.log
+**/*.swp
+**/.DS_Store
+**/Thumbs.db
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+LICENSE
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Tests
+**/TestResults/
+**/*Tests/
+**/*.Tests/
